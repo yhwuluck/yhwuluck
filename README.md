@@ -1,17 +1,21 @@
-# Hi, I'm Yuhang Wu (吴宇航) 👋
+# 🦊 Yuhang Wu · 吴宇航
 
-I'm a Ph.D. student in Computer Science and Technology at the [University of Electronic Science and Technology of China (UESTC)](https://en.uestc.edu.cn/), advised by [Prof. Shi Gu](https://guslab.org/).
+[Homepage](https://yhwuluck.github.io/) &nbsp; · &nbsp; [Google Scholar](https://scholar.google.com/citations?user=1euROI4AAAAJ&hl=zh-CN) &nbsp; · &nbsp; [Email](mailto:yhwubbadub@gmail.com)
 
-My research spans **NeuroAI**, **computational neuroscience**, and **spiking neural networks**. In [one of my projects](https://www.nature.com/articles/s42256-026-01306-9), I studied how learning multiple tasks can lead neural networks to develop specialized modules.
+I'm a Ph.D. student at [UESTC](https://en.uestc.edu.cn/), supervised by [Prof. Shi Gu](https://guslab.org/), working on **NeuroAI, computational neuroscience, and spiking neural networks**.
 
-## ⚡ About Me / 个人简介
+Previously, I was a member of the **UESTC ACM-ICPC team**, where I enjoyed both the challenge of solving interesting algorithmic problems and the camaraderie of working with teammates.
 
-- 🎓 I earned my bachelor's degree at UESTC in 2022 and stayed for the combined master's and Ph.D. program.
-- 💻 I was part of the **UESTC ACM-ICPC team**. I enjoyed the teamwork as much as the algorithmic puzzles.
-- 🔬 As AI agents make it easier to run experiments, I find myself thinking more about which questions are worth asking and what evidence would change my mind.
+## 🌍 Beyond Research
 
-## 📬 Get in Touch / 联系方式
+- 🏛️ **Travel & Museums** — I love exploring new places and discovering the stories behind them through museums.
+- 📺 **What I Watch** — I enjoy a wide range of shows, from Chinese historical and spy dramas like *大明王朝1566* and *潜伏* to American sitcoms and animated series like *Silicon Valley* and *Rick and Morty*.
+- 🎙️ **Podcasts** — Particularly drawn to conversations about technology, business, and the people behind them.
+- 📚 **Reading** — My bookshelf wanders between literature, science fiction, history, and sociology.
+- 🏓 **Sports** — I enjoy Zone 2 running and playing table tennis.
 
-I'm interested in research internships in **reinforcement learning**, **continual learning**, and **embodied intelligence**.
+## 🧭 How I Think
 
-[Homepage](https://yhwuluck.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=1euROI4AAAAJ&hl=zh-CN) · [Email](mailto:yhwubbadub@gmail.com)
+> Curious and enthusiastic, I strive to remain coachable and intellectually honest, with a growth mindset.
+>
+> As agentic AI lowers execution barriers, I place greater value on developing an independent perspective on where meaningful progress is possible, cultivating a taste for fundamental and consequential questions, and sharpening my research intuition through experimentation and reflection.
